@@ -18,9 +18,9 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
-[ssi_commission](ssi_commission/) | 14.0.1.5.0 |  | Commission Management
-[ssi_commission_operating_unit](ssi_commission_operating_unit/) | 14.0.1.0.0 |  | Commission + Operating Unit
-[ssi_commission_work_log](ssi_commission_work_log/) | 14.0.1.0.0 |  | Commission - Work Log Integration
+[ssi_commission](ssi_commission/) | 14.0.1.5.1 |  | Commission Management
+[ssi_commission_operating_unit](ssi_commission_operating_unit/) | 14.0.1.0.1 |  | Commission + Operating Unit
+[ssi_commission_work_log](ssi_commission_work_log/) | 14.0.1.0.1 |  | Commission - Work Log Integration
 
 [//]: # (end addons)
 
